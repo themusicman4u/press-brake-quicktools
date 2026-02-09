@@ -1,0 +1,283 @@
+.roi-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+
+.roi-back {
+  display: inline-block;
+  font-size: 0.875rem;
+  color: #3b82f6;
+  text-decoration: none;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.roi-back:hover {
+  text-decoration: underline;
+}
+
+.roi-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.roi-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 6px;
+}
+
+.roi-header p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* Layout */
+.roi-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+  .roi-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Panels */
+.roi-panel {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.roi-panel h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel-icon {
+  font-size: 1.2rem;
+  color: #3b82f6;
+}
+
+/* Input Fields */
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.input-row-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.input-field input {
+  padding: 8px 12px;
+  border: 2px solid #dbeafe;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #1e293b;
+  background: #f0f7ff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -moz-appearance: textfield;
+}
+
+.input-field input::-webkit-outer-spin-button,
+.input-field input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input-field input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.input-hint {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+/* Results */
+.roi-results {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.result-row:last-of-type {
+  border-bottom: none;
+}
+
+.result-label {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.result-label.bold {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.result-value {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.result-value.green {
+  color: #16a34a;
+}
+
+.result-value.red {
+  color: #dc2626;
+}
+
+.result-value.large {
+  font-size: 1.3rem;
+}
+
+.result-value.bold {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* Highlight row */
+.result-highlight {
+  background: #f0fdf4;
+  border: 2px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 14px 16px !important;
+  margin: 12px 0;
+  border-bottom: 2px solid #bbf7d0 !important;
+}
+
+/* Cumulative */
+.cumulative-section {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.cumulative-section h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.cumulative-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.cumulative-row .result-value {
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+/* Notes */
+.roi-notes {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 32px;
+}
+
+.roi-notes h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.roi-notes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.roi-notes li {
+  font-size: 0.825rem;
+  color: #334155;
+  padding: 3px 0;
+  line-height: 1.5;
+}
+
+.roi-notes li::before {
+  content: '• ';
+  color: #3b82f6;
+  font-weight: 700;
+}
+
+/* CTA */
+.roi-cta {
+  text-align: center;
+}
+
+.roi-button {
+  padding: 14px 40px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+  transition: transform 0.15s, box-shadow 0.2s, background 0.3s;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+}
+
+.roi-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+}
+
+.roi-button.complete {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  box-shadow: 0 4px 14px rgba(234, 88, 12, 0.3);
+}
+
+.roi-button.complete:hover {
+  box-shadow: 0 6px 20px rgba(234, 88, 12, 0.4);
+}
